@@ -1,0 +1,5 @@
+{
+  "name": "Daily Nonsense League",
+  "description": "A daily Wordle-style sports game. Every day the league invents a brand-new fake sport with one absurd house rule. Draft your squad, sim the match, beat the League Average, share your grade.",
+  "requestFramePermissions": ["clipboard-write"]
+}
